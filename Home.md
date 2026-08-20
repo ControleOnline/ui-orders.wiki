@@ -49,6 +49,12 @@ Home base da wiki tecnica do submodulo `ui-orders`.
 
 Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de detalhe funcional, a documentacao continua nesta wiki e nao no AGENTS.md.
 
+## Documentação técnica do módulo
+
+| Página | Conteúdo |
+| --- | --- |
+| [Order History — Criar fatura](OrderHistory-Criar-Fatura) | Botão e modal de criação de fatura a partir do histórico de compras (`#329`) |
+
 ## README migrado do repositorio
 
 - [README](README)
