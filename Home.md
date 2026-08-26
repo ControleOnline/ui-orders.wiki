@@ -56,6 +56,7 @@ Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de d
 | [Order History — Criar fatura](OrderHistory-Criar-Fatura) | Botão e modal de criação de fatura a partir do histórico de compras (`#329`) |
 | [LinkedOrderSettlement — Mesa com múltiplas comandas](LinkedOrderSettlement-Mesa-Comandas) | Árvore mesa→comandas→carts/sales; `listLinkedTabsUnderRoot`; smoke flowchart 1 (`#605`) |
 | [Flowchart 1 — Single product prepaid](Flowchart-1-Single-Product-Prepaid) | Smoke E2E balcão/prepaid 1 item até Ready (`flowchartIds: [1]`, `fluxo: compra-fluxo`, `#603`) |
+| [Waiter POS Charge](Waiter-POS-Charge) | Nó `waiterPosCharge` do flowchart #1: garçom cobra no POS após Ready e fecha a mesa (`#606`, `fluxo: financeiro-cobranca`) |
 
 ## README migrado do repositorio
 

@@ -7,3 +7,4 @@
 * [Order History — Criar fatura](OrderHistory-Criar-Fatura)
 * [LinkedOrderSettlement — Mesa com múltiplas comandas](LinkedOrderSettlement-Mesa-Comandas)
 * [Flowchart 1 — Single product prepaid](Flowchart-1-Single-Product-Prepaid)
+* [Waiter POS Charge](Waiter-POS-Charge)
