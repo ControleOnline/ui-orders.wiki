@@ -5,3 +5,4 @@
 * [Documentação para clientes](https://ajuda.controleonline.com/)
 * [README](README)
 * [Order History — Criar fatura](OrderHistory-Criar-Fatura)
+* [LinkedOrderSettlement — Mesa com múltiplas comandas](LinkedOrderSettlement-Mesa-Comandas)
