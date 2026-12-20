@@ -84,7 +84,7 @@ Referência de fronteiras: [MODOS_OPERACAO.md](https://github.com/ControleOnline
 | --- | --- |
 | Issue | https://github.com/ControleOnline/app-community/issues/606 |
 | Smoke Test Flows (app-community) | https://github.com/ControleOnline/app-community/wiki/Smoke-Test-Flows |
-| Skill canônica de fluxos | https://github.com/ControleOnline/agents-mcp/blob/master/agents/skills/shared/quality/smoke-test-flows.md |
+| Skill canônica de fluxos | https://github.com/ControleOnline/agents-brain-community/blob/master/agents/skills/shared/quality/smoke-test-flows.md |
 | LinkedOrderSettlement — Mesa com comandas | [LinkedOrderSettlement-Mesa-Comandas](LinkedOrderSettlement-Mesa-Comandas) |
 | Order History — Criar fatura | [OrderHistory-Criar-Fatura](OrderHistory-Criar-Fatura) |
 | App-Home | https://github.com/ControleOnline/app-community/wiki |
@@ -94,4 +94,4 @@ Referência de fronteiras: [MODOS_OPERACAO.md](https://github.com/ControleOnline
 
 - Implementação de produto do settlement/checkout (pré-existente).
 - Smokes de multi-comanda no ON CHECKOUT.
-- Alteração do catálogo canônico de fluxos em agents-mcp.
+- Alteração do catálogo canônico de fluxos em agents-brain-community.

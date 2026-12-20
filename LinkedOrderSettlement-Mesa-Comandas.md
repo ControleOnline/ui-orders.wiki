@@ -90,7 +90,7 @@ Prints previstos por etapa (nomes de referência):
 
 Config de device usada no mock do smoke (resumo): `pos-operation-mode: waiter`, `check-order-type: table`, `check-order-management-mode: manage`, cobrança local desligada (fora de escopo desta issue).
 
-**Gate QA:** evidência visual completa (prints por etapa + manifesto) é obrigatória para `agent:qa:accepted`. Ver [Smoke Test Flows](https://github.com/ControleOnline/app-community/wiki/Smoke-Test-Flows) e skill canônica em agents-mcp.
+**Gate QA:** evidência visual completa (prints por etapa + manifesto) é obrigatória para `agent:qa:accepted`. Ver [Smoke Test Flows](https://github.com/ControleOnline/app-community/wiki/Smoke-Test-Flows) e skill canônica em agents-brain-community.
 
 ## Fluxo resumido
 
@@ -133,7 +133,7 @@ Referência de fronteiras: [MODOS_OPERACAO.md](https://github.com/ControleOnline
 | Programa `#601` | https://github.com/ControleOnline/app-community/issues/601 |
 | Flowchart admin 1 | https://admin.controleonline.com/admin/flowcharts/1 |
 | Smoke Test Flows (app) | https://github.com/ControleOnline/app-community/wiki/Smoke-Test-Flows |
-| Skill smoke-test-flows | https://github.com/ControleOnline/agents-mcp/blob/master/agents/skills/shared/quality/smoke-test-flows.md |
+| Skill smoke-test-flows | https://github.com/ControleOnline/agents-brain-community/blob/master/agents/skills/shared/quality/smoke-test-flows.md |
 | Home `ui-orders` | https://github.com/ControleOnline/ui-orders/wiki |
 | App-Home | https://github.com/ControleOnline/app-community/wiki |
 

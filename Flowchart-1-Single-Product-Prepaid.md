@@ -5,7 +5,7 @@ Documentação técnica da jornada de smoke E2E do **flowchart admin id=1** (`sa
 - **Issue de origem:** [app-community#603](https://github.com/ControleOnline/app-community/issues/603)
 - **Programa pai:** [app-community#601](https://github.com/ControleOnline/app-community/issues/601)
 - **Admin flowchart:** [flowcharts/1](https://admin.controleonline.com/admin/flowcharts/1)
-- **Catálogo de negócio:** `fluxo: compra-fluxo` (skill [smoke-test-flows.md](https://github.com/ControleOnline/agents-mcp/blob/master/agents/skills/shared/quality/smoke-test-flows.md))
+- **Catálogo de negócio:** `fluxo: compra-fluxo` (skill [smoke-test-flows.md](https://github.com/ControleOnline/agents-brain-community/blob/master/agents/skills/shared/quality/smoke-test-flows.md))
 - **Espelho no app:** [Smoke Test Flows](https://github.com/ControleOnline/app-community/wiki/Smoke-Test-Flows)
 
 ## Objetivo
@@ -93,7 +93,7 @@ O manifesto JSON deve conter no mínimo:
 }
 ```
 
-`assertCompleteEvidence` falha se faltar qualquer id de `REQUIRED_PRINT_STEPS`. QA **deve recusar** se a evidência não permitir reconstruir a jornada só com os prints (mesmo critério do gate em [agents-mcp#177](https://github.com/ControleOnline/agents-mcp/issues/177)).
+`assertCompleteEvidence` falha se faltar qualquer id de `REQUIRED_PRINT_STEPS`. QA **deve recusar** se a evidência não permitir reconstruir a jornada só com os prints (mesmo critério do gate em [agents-brain-community#177](https://github.com/ControleOnline/agents-brain-community/issues/177)).
 
 ## Passos da jornada (resumo técnico)
 
@@ -126,8 +126,8 @@ Os backends de pedido/invoice/display são **mockados** no browser (helpers); o 
 | --- | --- |
 | App Home (smoke catalog) | https://github.com/ControleOnline/app-community/wiki/Smoke-Test-Flows |
 | ui-orders Home | [Home](Home) |
-| Skill canônica | https://github.com/ControleOnline/agents-mcp/blob/master/agents/skills/shared/quality/smoke-test-flows.md |
-| Gate flowchartIds | https://github.com/ControleOnline/agents-mcp/issues/177 |
+| Skill canônica | https://github.com/ControleOnline/agents-brain-community/blob/master/agents/skills/shared/quality/smoke-test-flows.md |
+| Gate flowchartIds | https://github.com/ControleOnline/agents-brain-community/issues/177 |
 | MODOS_OPERACAO | https://github.com/ControleOnline/app-community/blob/master/MODOS_OPERACAO.md |
 
 ## Fora de escopo desta página
